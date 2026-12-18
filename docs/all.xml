@@ -6,23 +6,9 @@
     <link>https://www.ou.edu/ai/news-and-events</link>
     <description>News and events about artificial intelligence at the University of Oklahoma.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:44:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:04:19 +0000</lastBuildDate>
     <ttl>180</ttl>
     <atom:link href="https://ou-disc.github.io/ou-ai-rss/all.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Grading Oasis: Focus on Grading in a Communal Grading Space</title>
-      <link>https://calendar.ou.edu/live/events/123298-grading-oasis-focus-on-grading-in-a-communal</link>
-      <guid isPermaLink="false">https://calendar.ou.edu/live/events/123298-grading-oasis-focus-on-grading-in-a-communal#123304</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
-      <category>Event</category>
-      <description>&lt;p&gt;&lt;strong&gt;Location:&lt;/strong&gt; In-person on the Norman Campus, Location provided following registration&lt;/p&gt;&lt;picture class="lw_image"&gt;
-	&lt;source type="image/webp" srcset="https://calendar.ou.edu/live/image/scale/2x/gid/32/width/80/height/80/crop/1/src_region/0,0,600,600/3189_cfe_event_image.rev.1611607360.webp 2x, https://calendar.ou.edu/live/image/scale/3x/gid/32/width/80/height/80/crop/1/src_region/0,0,600,600/3189_cfe_event_image.rev.1611607360.webp 3x" data-origin="responsive"/&gt;
-	&lt;source type="image/png" srcset="https://calendar.ou.edu/live/image/scale/2x/gid/32/width/80/height/80/crop/1/src_region/0,0,600,600/3189_cfe_event_image.rev.1611607360.png 2x, https://calendar.ou.edu/live/image/scale/3x/gid/32/width/80/height/80/crop/1/src_region/0,0,600,600/3189_cfe_event_image.rev.1611607360.png 3x" data-origin="responsive"/&gt;
-	&lt;img src="https://calendar.ou.edu/live/image/gid/32/width/80/height/80/crop/1/src_region/0,0,600,600/3189_cfe_event_image.rev.1611607360.png" alt="" width="80" height="80" srcset="https://calendar.ou.edu/live/image/scale/2x/gid/32/width/80/height/80/crop/1/src_region/0,0,600,600/3189_cfe_event_image.rev.1611607360.png 2x, https://calendar.ou.edu/live/image/scale/3x/gid/32/width/80/height/80/crop/1/src_region/0,0,600,600/3189_cfe_event_image.rev.1611607360.png 3x" data-max-w="600" data-max-h="600" loading="lazy" data-optimized="true"/&gt;
-&lt;/picture&gt;
- &lt;p&gt;Join CFE to grade, light snacks provided.&lt;/p&gt;</description>
-      <media:content url="https://calendar.ou.edu/live/image/gid/32/width/80/height/80/crop/1/src_region/0,0,600,600/3189_cfe_event_image.png" medium="image" />
-    </item>
     <item>
       <title>(Re)Designing Your Course: Course Design Using Backward Design</title>
       <link>https://calendar.ou.edu/live/events/124690-redesigning-your-course-course-design-using-backward-</link>
